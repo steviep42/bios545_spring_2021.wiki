@@ -16,9 +16,9 @@ This class takes place in the Winter/Spring Semester of 2018. The format will be
 |                             |                                                               | 
 | ----------------------------|---------------------------------------------------------------| 
 | **Course Title**            | Intro to R Programming                                        | 
-| **Location**                | Claudia Nance Rollins 4001                                    |  
+| **Location**                | Online                                     |  
 | **Instructor**              | Steve Pittard wsp@emory.edu                                   |
-| **TA**                      | Dane Van Domelen dvandom@emory.edu                            |
+| **TA**                      | Thomas Hsiao thomas.hsiao@emory.edu                             |
 | **Class Schedule**          | 01/22/18 - 05/08/18 Mondays  3:00 - 4:50 PM                   |
 |                             |                                                               |
 | **Instructor Office Hours** | Fridays, 1:00-2:00 PM, GCR 366                                |
@@ -39,7 +39,6 @@ There is no official textbook for this course though the textbooks listed below 
 ## Grading
 
 * Homework assignments: 80% (4 homeworks)
-* Final exam: 20% (In class, open notes but no email)
 
 ## Grade Scale
 
