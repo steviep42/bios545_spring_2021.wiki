@@ -19,10 +19,10 @@ This class takes place in the Winter/Spring Semester of 2018. The format will be
 | **Location**                | Online                                     |  
 | **Instructor**              | Steve Pittard wsp@emory.edu                                   |
 | **TA**                      | Thomas Hsiao thomas.hsiao@emory.edu                             |
-| **Class Schedule**          | 01/22/18 - 05/08/18 Mondays  3:00 - 4:50 PM                   |
+| **Class Schedule**          | 01/25/21 - 05/05/21 Wed 8:00 - 9:50 a.m.                   |
 |                             |                                                               |
-| **Instructor Office Hours** | Fridays, 1:00-2:00 PM, GCR 366                                |
-| **TA Office Hours**         | Thursdays at 11 a.m.GCR 323                                                           | 
+| **Instructor Office Hours** | TBD                                |
+| **TA Office Hours**         | TBD                                                         | 
 | **Prerequisites**           | [BIOS 501](http://bit.ly/2CTl9Z5) or permission of instructor |
 
 
