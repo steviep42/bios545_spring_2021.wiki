@@ -16,8 +16,8 @@
 | 04/05/21 | Aggregation | |
 | 04/12/21 |  Web Scraping | |
 | 04/19/21 |  Statistical Analysis | |
-| 04/26/21 | Git | |
-| 05/03/21 | Predictive Modeling | |
+| 04/26/21 | Predictive Modeling | |
+| 05/03/21 | Git | |
 | 05/07/18 | Final (In class) | |
 
 
