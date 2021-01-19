@@ -18,7 +18,7 @@
 | 04/19/21 |  Statistical Analysis | |
 | 04/26/21 | Predictive Modeling | |
 | 05/03/21 | High Performance R | |
-| 05/07/18 | Final (In class) | |
+| 05/07/18 | Last Day Of Class | |
 
 
 
