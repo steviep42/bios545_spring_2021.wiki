@@ -38,8 +38,7 @@ There is no official textbook for this course though the textbooks listed below 
 
 ## Grading
 
-* Homework assignments: 80% (4 homeworks)
-* Final exam: 20% (In class, open notes but no email)
+* Homework assignments: 100% (4 homeworks)
 
 ## Grade Scale
 
@@ -58,7 +57,7 @@ Your work is governed by the [Rollins School of Public Health Honor Code](https:
 
 ## Emergencies 
 
-If you have an emergency situation (medical or family) that you think will impact your ability to complete an assignment on time or sit for the Final exam then you must report it via email to the instructor, TA, and Melissa Sherrer msherre@emory.edu the Biostatistics ADAP. This email should provide a detailed explanation, including any relevant documentation (e.g. physician letters), in support of your request for an exception. It is important to note that the instructor reserves the right to **not** accept the explanation. 
+If you have an emergency situation (medical or family) that you think will impact your ability to complete an assignment on time or sit for the Final exam then you must report it via email to the instructor, TA, and Melissa Sherrer msherre@emory.edu the Biostatistics ADAP. This email should provide a detailed explanation, including any relevant documentation (e.g. physician letters), in support of your request for an exception. It is important to note that the instructor reserves the right to **not** accept the explanation.
 
 ## Homework Assignments 
 
