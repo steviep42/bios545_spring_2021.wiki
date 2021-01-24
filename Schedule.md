@@ -10,17 +10,13 @@
 | 02/22/21 | Data Frames and Control Statements  |  |
 | 03/01/21 | Functions Part 1   |            |
 | 03/08/21 | Functions Part 2 and Debugging   |         |
-| 03/15/21 |  Graphics Part 1 | |
-| 03/22/21 | Graphics Part 2 | |
-| 03/29/21 |  Package Development | |
-| 04/05/21 | Aggregation | |
-| 04/12/21 |  Web Scraping | |
-| 04/19/21 |  Statistical Analysis | |
-| 04/26/21 | Predictive Modeling | |
-| 05/03/21 | High Performance R | |
-| 05/07/18 | Last Day Of Class | |
-
-
-
-
+| 03/15/21 | Reading Day - No Class | |
+| 03/22/21 |  Graphics Part 1 | |
+| 03/29/21 | Graphics Part 2 | |
+| 04/05/21 |  Package Development | |
+| 04/12/21 | Aggregation | |
+| 04/19/21 |  Web Scraping | |
+| 04/26/21 |  Statistical Analysis | |
+| 05/03/21 | Predictive Modeling | |
+| 05/07/21 | High Performance R | |
 
