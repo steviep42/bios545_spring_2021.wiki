@@ -17,6 +17,8 @@
 | 04/12/21 | Aggregation | |
 | 04/19/21 |  Web Scraping | |
 | 04/26/21 |  Statistical Analysis | |
-| 05/03/21 | Predictive Modeling | |
-| 05/07/21 | High Performance R | |
+| 05/03/21 | High Performance R | |
+| 05/05/21 | Last Day of Class for all Rollins Courses| |
+| 05/06-12/21 | Final Exam Period | |
+
 
