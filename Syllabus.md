@@ -9,7 +9,7 @@ This class is designed to provide an introduction to R and R programming. Upon s
    * Make adjustments to code to measure and improve performance
    * Create Reproducible R Code for distribution and collaboration 
 
-This class takes place in the Winter/Spring Semester of 2018. The format will be a mixture of lectures and labs. The schedule below represents the intended content although the instructor may elect to substitute in topics as deemed appropriate. 
+This class takes place in the Winter/Spring Semester of 2021. The format will be a mixture of lectures and labs. The schedule below represents the intended content although the instructor may elect to substitute in topics as deemed appropriate or in response to feedback.
 
 ## Class Info
 
