@@ -16,7 +16,7 @@ This class takes place in the Winter/Spring Semester of 2021. The format will be
 |                             |                                                               | 
 | ----------------------------|---------------------------------------------------------------| 
 | **Course Title**            | Intro to R Programming                                        | 
-| **Location**                | Claudia Nance Rollins 4001                                    |  
+| **Location**                | Online via Zoom                                    |  
 | **Instructor**              | Steve Pittard wsp@emory.edu                                   |
 | **TA**                      | Thomas Hsaio thomas.hsiao@emory.edu                            |
 | **Class Schedule**          | 01/26/21 - 05/05/21 Mondays  8:00 - 9:50 AM                   |
