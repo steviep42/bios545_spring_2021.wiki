@@ -18,17 +18,17 @@ This class takes place in the Winter/Spring Semester of 2021. The format will be
 | **Course Title**            | Intro to R Programming                                        | 
 | **Location**                | Claudia Nance Rollins 4001                                    |  
 | **Instructor**              | Steve Pittard wsp@emory.edu                                   |
-| **TA**                      | Dane Van Domelen dvandom@emory.edu                            |
-| **Class Schedule**          | 01/22/18 - 05/08/18 Mondays  3:00 - 4:50 PM                   |
+| **TA**                      | Thomas Hsaio thomas.hsiao@emory.edu                            |
+| **Class Schedule**          | 01/26/21 - 05/05/21 Mondays  8:00 - 9:50 AM                   |
 |                             |                                                               |
-| **Instructor Office Hours** | Fridays, 1:00-2:00 PM, GCR 366                                |
-| **TA Office Hours**         | Thursdays at 11 a.m.GCR 323                                                           | 
-| **Prerequisites**           | [BIOS 501](http://bit.ly/2CTl9Z5) or permission of instructor |
+| **Instructor Office Hours** | Fridays, 10:00 a.m. - 11:00 AM or by arrangement                             |
+| **TA Office Hours**         | Monday at 9 a.m. - 10 a.m. EST                                                           | 
+| **Prerequisites**           | [BIOS 501](http://bit.ly/2CTl9Z5)  |
 
 
 ## Textbook
 
-There is no official textbook for this course though the textbooks listed below might be helpful. However, I will  discuss the availability of high quality, open source, FREE documentation for R so it is recommended that you wait until after the first session before considering the purchase of any books. Also consider that Emory offers a subscription to the technical series of Safari publications which includes many books on R, Python, and Data Science. All Emory students, faculty, and staff can access this via [this link](https://proxy.library.emory.edu/login?url=http://proquest.safaribooksonline.com/?uicode=emory)
+There is no official textbook for this course, though the textbooks listed below might be helpful. However, I will discuss the availability of high-quality, open-source, FREE documentation for R so it is recommended that you wait until after the first session before considering the purchase of any books. Also consider that Emory offers a subscription to the technical series of Safari publications which includes many books on R, Python, and Data Science. All Emory students, faculty, and staff can access this via [this link](https://proxy.library.emory.edu/login?url=http://proquest.safaribooksonline.com/?uicode=emory)
 
 * [R for Beginners](https://cran.r-project.org/doc/contrib/Paradis-rdebuts_en.pdf), Paradis, E.
 * [A Beginner's Guide to R](http://www.amazon.com/Beginners-Guide-Use-Alain-Zuur/dp/0387938362), Zuur, Ieno, Meesters
@@ -38,7 +38,7 @@ There is no official textbook for this course though the textbooks listed below 
 
 ## Grading
 
-* Homework assignments: 100% (4 homeworks)
+* Homework assignments: 100% (4 homework assignments)
 
 ## Grade Scale
 
