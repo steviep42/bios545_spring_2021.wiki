@@ -21,8 +21,8 @@ This class takes place in the Winter/Spring Semester of 2021. The format will be
 | **TA**                      | Thomas Hsaio thomas.hsiao@emory.edu                            |
 | **Class Schedule**          | 01/26/21 - 05/05/21 Mondays  8:00 - 9:50 AM                   |
 |                             |                                                               |
-| **Instructor Office Hours** | Fridays, 10:00 a.m. - 11:00 AM or by arrangement                             |
-| **TA Office Hours**         | Monday at 9 a.m. - 10 a.m. EST                                                           | 
+| **Instructor Office Hours** | Fridays, 10:00 AM - 11:00 AM or by arrangement                             |
+| **TA Office Hours**         | Mondays, 09:00 AM - 10:00 AM EST                                                           | 
 | **Prerequisites**           | [BIOS 501](http://bit.ly/2CTl9Z5)  |
 
 
